@@ -5,13 +5,12 @@ import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-
 import java.util.List;
+@Entity
 @AllArgsConstructor
 @NoArgsConstructor
 @Data
-@Table ( name = "tb_ missoes")
-@Entity
+@Table ( name = "tb_missoes")
 public class MissoesModel {
 @Id
 @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -21,8 +20,7 @@ public class MissoesModel {
 
     private String dificuldade;
 
-    private NinjaModel ninja;
 //   @OneToMany--uma missao pode ter varios ninjas
-    @OneToMany(mappedBy = "missoes")
+    @OneToMany(mappedBy ="missoes")
     private List<NinjaModel> ninjas ;
 }

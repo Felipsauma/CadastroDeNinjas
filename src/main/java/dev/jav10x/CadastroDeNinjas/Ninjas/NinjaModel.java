@@ -10,12 +10,12 @@ import java.util.List;
 
 // Entity ele transforma uma classe em uma entidade do BD
 // JPA = java persistence API
+@Entity
 @AllArgsConstructor
 @NoArgsConstructor
 @Data
-@Entity
 @Table(name = "tb_cadastro")
-public class NinjaModel extends MissoesModel {
+public class NinjaModel{
 @Id
 @GeneratedValue(strategy = GenerationType.IDENTITY)
 @Column ( name = "id")
